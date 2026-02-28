@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные строки -->
+    <string name="app_name">Expense Tracker</string>
+    <string name="hello_world">Добро пожаловать в Expense Tracker!</string>
+    
+    <!-- Кнопки -->
+    <string name="btn_add_expense">Добавить расход</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_edit">Редактировать</string>
+    
+    <!-- Поля ввода -->
+    <string name="label_amount">Сумма</string>
+    <string name="label_category">Категория</string>
+    <string name="label_description">Описание (опционально)</string>
+    <string name="label_date">Дата</string>
+    <string name="label_time">Время</string>
+    <string name="label_receipt">Чек (фото)</string>
+    
+    <!-- Подсказки -->
+    <string name="hint_amount">Введите сумму расхода</string>
+    <string name="hint_description">Введите описание расхода</string>
+    
+    <!-- Вкладки -->
+    <string name="tab_expenses">Расходы</string>
+    <string name="tab_categories">Категории</string>
+    <string name="tab_statistics">Статистика</string>
+    
+    <!-- Сообщения об ошибках -->
+    <string name="error_amount_required">Укажите сумму</string>
+    <string name="error_invalid_amount">Некорректная сумма</string>
+    <string name="error_category_required">Выберите категорию</string>
+    
+    <!-- Сообщения об успехе -->
+    <string name="success_expense_added">Расход добавлен</string>
+    <string name="success_expense_updated">Расход обновлен</string>
+    <string name="success_expense_deleted">Расход удален</string>
+    
+    <!-- Статистика -->
+    <string name="total_expenses_month">Расходы за месяц:</string>
+    <string name="total_expenses_day">Расходы за день:</string>
+    <string name="total_expenses_all">Всего расходов:</string>
+    
+    <!-- Прочее -->
+    <string name="empty_expenses_list">Нет расходов</string>
+    <string name="loading">Загрузка...</string>
+</resources>

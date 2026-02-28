@@ -1,0 +1,23 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+dependencyResolutionManagement {
+    // Allow project-level repositories but prefer those declared in settings.gradle
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+        // required for MPAndroidChart
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "MobileApp"
+include ':app'

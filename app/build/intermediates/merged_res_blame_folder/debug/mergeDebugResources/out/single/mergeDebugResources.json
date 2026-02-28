@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_item_category_total.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\item_category_total.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_dialog_add_expense.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\dialog_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_fragment_expense_list.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\fragment_expense_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\menu_menu_expense_list.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\menu\\menu_expense_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_fragment_stats.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\fragment_stats.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_dialog_filter.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\dialog_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-debug-31:\\layout_item_expense.xml.flat",
+        "source": "C:\\Users\\Tembulat\\.gradle\\daemon\\9.2.1\\com.example.app-main-33:\\layout\\item_expense.xml"
+    },
+    {
+        "merged": "com.example.app-debug-31:/layout_item_category_total.xml.flat",
+        "source": "com.example.app-main-33:/layout/item_category_total.xml"
+    }
+]

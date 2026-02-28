@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="primary">#6C5CE7</color>
+    <color name="primary_variant">#5F4FD6</color>
+    <color name="secondary">#00BFA5</color>
+    <color name="secondary_variant">#009688</color>
+    
+    <!-- Цвета текста -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- Цвета фона -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Цвета для статусов -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Цвета категорий -->
+    <color name="category_food">#FF6B6B</color>
+    <color name="category_transport">#4ECDC4</color>
+    <color name="category_housing">#45B7D1</color>
+    <color name="category_entertainment">#FFA07A</color>
+    <color name="category_health">#98D8C8</color>
+    <color name="category_education">#6C5CE7</color>
+    <color name="category_clothes">#FD79A8</color>
+    <color name="category_utilities">#FDCB6E</color>
+    <color name="category_other">#B2BEB5</color>
+</resources>

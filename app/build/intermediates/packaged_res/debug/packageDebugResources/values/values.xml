@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="category_clothes">#FD79A8</color>
+    <color name="category_education">#6C5CE7</color>
+    <color name="category_entertainment">#FFA07A</color>
+    <color name="category_food">#FF6B6B</color>
+    <color name="category_health">#98D8C8</color>
+    <color name="category_housing">#45B7D1</color>
+    <color name="category_other">#B2BEB5</color>
+    <color name="category_transport">#4ECDC4</color>
+    <color name="category_utilities">#FDCB6E</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    <color name="primary">#6C5CE7</color>
+    <color name="primary_variant">#5F4FD6</color>
+    <color name="secondary">#00BFA5</color>
+    <color name="secondary_variant">#009688</color>
+    <color name="success">#4CAF50</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="warning">#FFC107</color>
+    <string name="app_name">Expense Tracker</string>
+    <string name="btn_add_expense">Добавить расход</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="btn_edit">Редактировать</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="empty_expenses_list">Нет расходов</string>
+    <string name="error_amount_required">Укажите сумму</string>
+    <string name="error_category_required">Выберите категорию</string>
+    <string name="error_invalid_amount">Некорректная сумма</string>
+    <string name="hello_world">Добро пожаловать в Expense Tracker!</string>
+    <string name="hint_amount">Введите сумму расхода</string>
+    <string name="hint_description">Введите описание расхода</string>
+    <string name="label_amount">Сумма</string>
+    <string name="label_category">Категория</string>
+    <string name="label_date">Дата</string>
+    <string name="label_description">Описание (опционально)</string>
+    <string name="label_receipt">Чек (фото)</string>
+    <string name="label_time">Время</string>
+    <string name="loading">Загрузка...</string>
+    <string name="success_expense_added">Расход добавлен</string>
+    <string name="success_expense_deleted">Расход удален</string>
+    <string name="success_expense_updated">Расход обновлен</string>
+    <string name="tab_categories">Категории</string>
+    <string name="tab_expenses">Расходы</string>
+    <string name="tab_statistics">Статистика</string>
+    <string name="total_expenses_all">Всего расходов:</string>
+    <string name="total_expenses_day">Расходы за день:</string>
+    <string name="total_expenses_month">Расходы за месяц:</string>
+    <style name="TextAppearance.Body" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextAppearance.Caption" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.Subtitle" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextAppearance.Title" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Theme.MobileApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        
+        <item name="android:statusBarColor">@color/primary</item>
+        
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>
